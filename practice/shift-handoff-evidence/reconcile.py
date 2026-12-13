@@ -13,7 +13,10 @@ FIELDS = ['request_id', 'handoff_id', 'offered_at', 'deadline', 'acknowledged_at
 def utc(value):
     if not value.endswith('Z'):
         raise ValueError('UTC timestamps ending in Z required')
-    return datetime.fromisoformat(value[:-1] + '+00:00')
+    parsed = datetime.fromisoformat(value[:-1] + '+00:00')
+    if parsed.tzinfo is None:
+        raise ValueError('UTC timestamps require a time of day, not just a date')
+    return parsed
 
 
 def reconcile(rows, observed_through):
