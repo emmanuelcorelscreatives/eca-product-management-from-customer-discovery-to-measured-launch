@@ -1,0 +1,13 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 25: Challenge and review: Metrics and opportunity sizing
+Resource: Review checks
+Purpose: Helps you verify that the correction is reproducible and that the sample check is not overstated.
+
+□ B3 remains 1000; C3 records the audited eligible count of 600.
+□ B8 and B9 retain the original results, 40 and 120.
+□ C8 contains =C3*C4*C6 and gives 24; C9 contains =C3*C5*C7 and gives 72.
+□ C13 contains =C11-C12 and gives 4; C14 contains =C12/C11 and gives approximately 0.667.
+□ The estimate statement labels 24–72 as a conditional 30-day scenario, not a forecast or observed improvement.
+□ The measurement statement says the event undercounts confirmed completions in this check, without extending the sample match share to the whole population.
+□ The record retains the changed input, the comparison, both corrected statements, and the unresolved validation check.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shift handoff practice</title><style>body{font:18px system-ui;max-width:760px;margin:2rem auto;padding:1rem;background:#f8fafc;color:#172033}article{background:white;border:1px solid #aab5c4;padding:1.2rem;margin:1rem 0}button{font:inherit;padding:.6rem;cursor:pointer}button:disabled{cursor:default}small{display:block}#feedback{padding:1rem}</style></head>
+<body><h1>Shift handoff</h1><p>Offline synthetic prototype. You are the receiving operator, Alex. Reload resets this practice screen.</p><p>This does not commit a real handoff or contact any service.</p>
+<article aria-labelledby="r101"><h2 id="r101">R-101: delivery question</h2><p>Outgoing operator: Sam</p><p>Proposed receiving operator: Alex</p><p id="state101">Pending acknowledgement</p><button type="button" id="accept101">Acknowledge R-101</button></article>
+<article aria-labelledby="r102"><h2 id="r102">R-102: stock question</h2><p>Confirmed owner: Jordan</p><p>Already acknowledged in the fictional record. Not offered to Alex.</p><button type="button" disabled>Already acknowledged by Jordan</button></article>
+<p id="feedback" role="status" aria-live="polite">No action taken in this session.</p><button type="button" id="reset">Reset practice</button>
+<script>
+const state=document.getElementById('state101'), accept=document.getElementById('accept101'), feedback=document.getElementById('feedback');
+accept.addEventListener('click',()=>{state.textContent='Acknowledged by Alex in this prototype';accept.disabled=true;feedback.textContent='R-101 now shows Alex as the acknowledged recipient in this local demonstration. No real request was changed.';});
+document.getElementById('reset').addEventListener('click',()=>{state.textContent='Pending acknowledgement';accept.disabled=false;feedback.textContent='No action taken in this session.';});
+</script></body></html>

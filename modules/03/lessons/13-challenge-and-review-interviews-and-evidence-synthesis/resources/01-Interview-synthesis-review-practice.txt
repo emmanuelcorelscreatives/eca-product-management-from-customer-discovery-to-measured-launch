@@ -1,0 +1,25 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 13: Challenge and review: Interviews and evidence synthesis
+Resource: Interview synthesis review practice
+Purpose: Provides a complete fictional transcript and two proposed insights for checking claims against their cited passages.
+
+FICTIONAL PRACTICE MATERIAL
+
+Synthesis
+Customers rely on automatic board alerts instead of checking email to track requests. [P03, 06:10–06:38]
+
+Transcript P03
+P03, 06:10–06:38
+Interviewer: What happened when the request status was unclear last Tuesday?
+P03: I still check my email, but I also opened the shared board twice on Tuesday to see whether the request moved.
+Interviewer: What prompted you to check the board?
+P03: I had a deadline that afternoon. I didn't get a notification; I remembered and checked.
+
+Practice insight
+Phone users cannot access the board, so they always message the coordinator. [P04, 04:20–04:43]
+
+Transcript P04
+P04, 04:20–04:43
+Interviewer: What did you do when the status was unclear last week?
+P04: On Thursday I sent a message to the coordinator. I didn't open the board because I was on my phone and the link was in my work computer bookmarks.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,106 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 4: Research questions
+Resource: Decision-Relevant Research Questions Worksheet
+Purpose: Help you connect uncertain assumptions to research questions, relevant evidence, and product decisions that could change.
+
+DECISION-RELEVANT RESEARCH QUESTIONS WORKSHEET
+
+DECISION
+What specific choice will this research inform?
+
+Decision: ______________________________________________________________
+
+AUDIENCE AND SITUATION
+Use the customer segment, relevant situation, and current workaround already specified.
+
+Audience and situation: _________________________________________________
+
+RESEARCH-QUESTION TABLE
+
+1.
+Assumption: _____________________________________________________________
+Research question: ______________________________________________________
+Evidence to look for: ___________________________________________________
+Answer that would change the decision: __________________________________
+
+2.
+Assumption: _____________________________________________________________
+Research question: ______________________________________________________
+Evidence to look for: ___________________________________________________
+Answer that would change the decision: __________________________________
+
+3.
+Assumption: _____________________________________________________________
+Research question: ______________________________________________________
+Evidence to look for: ___________________________________________________
+Answer that would change the decision: __________________________________
+
+4.
+Assumption: _____________________________________________________________
+Research question: ______________________________________________________
+Evidence to look for: ___________________________________________________
+Answer that would change the decision: __________________________________
+
+5.
+Assumption: _____________________________________________________________
+Research question: ______________________________________________________
+Evidence to look for: ___________________________________________________
+Answer that would change the decision: __________________________________
+
+QUESTION CHECK
+
+[ ] The question is tied to a specific assumption.
+[ ] The question seeks behavior, events, constraints, records, or consequences.
+[ ] The question does not ask for approval of the proposed solution.
+[ ] The question allows an answer that conflicts with the idea.
+[ ] I can name a contrary answer that would change the decision.
+[ ] The question is not a duplicate or merely interesting background information.
+
+FLIP TEST
+
+Research question: ______________________________________________________
+
+Plausible answer A: _____________________________________________________
+Decision after answer A: ________________________________________________
+
+Plausible answer B: _____________________________________________________
+Decision after answer B: ________________________________________________
+
+If both answers lead to the same action, rewrite or remove the question.
+
+COMPLETED EXAMPLE
+
+Decision: Continue discovery on a shared shift-cover coordination concept, change the focus, or stop.
+
+Audience and situation: Independent restaurant managers responding to a staff cancellation less than 24 hours before a shift; current workaround: group text.
+
+1.
+Assumption: Last-minute cancellations happen often enough to create a recurring coordination problem.
+Research question: How frequently have managers dealt with a cancellation less than 24 hours before a shift, and what happened in the most recent cases?
+Evidence to look for: Recent examples, approximate counts, dates, and outcomes.
+Answer that would change the decision: If cases are rare, stop or investigate a different situation.
+
+2.
+Assumption: The group-text workaround is slow or unreliable.
+Research question: What steps did managers take during the most recent cancellation, and where did the process slow down or fail?
+Evidence to look for: Sequence, channels, elapsed time, unanswered messages, and handoffs.
+Answer that would change the decision: If group text resolves the issue quickly and reliably, find a different benefit or stop.
+
+3.
+Assumption: The manager is responsible for coordinating coverage.
+Research question: Who took responsibility for finding coverage, and who approved the final assignment?
+Evidence to look for: Roles, ownership, handoffs, and final approval.
+Answer that would change the decision: If employees coordinate without the manager, revise the audience and workflow focus.
+
+4.
+Assumption: Late or missing coverage produces a meaningful operational consequence.
+Research question: What changed in the operation when coverage was late or unavailable?
+Evidence to look for: Manager time, overtime, reduced service, delayed opening, or no material effect.
+Answer that would change the decision: If consequences are consistently minor, lower the problem's importance.
+
+5.
+Assumption: Managers must check eligibility and availability before assigning a replacement.
+Research question: What information did managers check before confirming the replacement?
+Evidence to look for: Availability, role fit, qualifications, policy constraints, and approval.
+Answer that would change the decision: If verification is the main obstacle, change the product direction.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,49 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 12: Guided build: Interviews and evidence synthesis
+Resource: Worked notes and synthesis
+Purpose: Exact worked entries and source ranges for reproducing the demonstration, plus a structure to reuse with consented interviews.
+
+NOTES TAB — paste the following tab-separated lines into A1:E7 of Notes.
+Note ID	Source	Observation	Situation	Tentative reading
+N01	V01 T1	Used a spreadsheet and direct texts to seek a replacement.	Two days before a food drive.	A change crossed messaging and the schedule.
+N02	V01 T2-T3	An old-time arrival followed the update; about twenty minutes spent sorting it out on site.	Same food-drive change; coordinator does not know how often it happens.	A shared status might reduce confusion; investigate.
+N03	V02 T1	Posted an open shift in group chat and later updated the sheet.	Monday request; confirmed name written Tuesday.	Messaging and the schedule were separate steps.
+N04	V02 T2-T3	Checked setup training before confirming; described the process as manageable.	First respondent was trained for setup.	Unrestricted self-claiming could bypass a check.
+N05	V03 T1-T2	Called a standby volunteer and wrote the replacement on a printout.	Several volunteers do not use group chat.	Phone coordination may suit this group.
+N06	V03 T3	Said the printout was enough for the small event.	Last shift change described by V03.	Do not assume a digital change is needed here.
+
+LINKS FOR NOTES SOURCE CELLS
+B2 → Sources!A2:D2
+B3 → Sources!A3:D4
+B4 → Sources!A5:D5
+B5 → Sources!A6:D7
+B6 → Sources!A8:D9
+B7 → Sources!A10:D10
+
+SYNTHESIS TAB — paste the following tab-separated lines into A1:F4 of Synthesis. Empty fields between tabs are intentional.
+Insight ID	Bounded insight	Source 1	Source 2	Contrast	Boundary or assumption
+I01	In two of these three accounts, a recent shift change involved messaging and a separate schedule.	V01 T1-T2	V02 T1	V03 T1-T3	Three recalled examples; no frequency estimate.
+I02	Two accounts reveal different checks around shift changes: communicating an update and verifying training.	V01 T2	V02 T2-T3		Different checks; a shared rule remains untested.
+I03	For V03's last small event, a call and a printout were enough to handle a shift change.	V03 T1-T3			Bounded to the small event V03 described.
+
+LINKS FOR INSIGHT CELLS
+C2 → Sources!A2:D3
+D2 → Sources!A5:D5
+E2 → Sources!A8:D10
+C3 → Sources!A3:D3
+D3 → Sources!A6:D7
+C4 → Sources!A8:D10
+
+TRACE TABLE — paste the following tab-separated lines into A8:F10 of Synthesis.
+Starting assumption	What we expected to hear	What the accounts show	Source 1	Source 2	Current reading
+Every change creates troublesome work in multiple places.	Each coordinator describes a difficult handoff.	V01 missed an update; V02 called chat-to-sheet manageable; V03 said calls and printout were enough.	V01 T2	V03 T1-T3	Mixed across these accounts.
+Self-service swaps would be useful to all three coordinators.	A replacement could simply claim an open slot.	V02 checked training; V03 used calls to reach a standby volunteer.	V02 T2-T3	V03 T1-T3	Usefulness untested.
+
+LINKS FOR TRACE CELLS
+D9 → Sources!A3:D3
+E9 → Sources!A8:D10
+D10 → Sources!A6:D7
+E10 → Sources!A8:D10
+
+INDEPENDENT PRACTICE — approximately 60 minutes: 10 minutes inspect source turns and situation; 15 minutes write source-linked notes; 20 minutes group observations into bounded insights; 10 minutes compare expectations with observations; 5 minutes open every insight link and inspect its destination.
+
+Verified course plan date: 2026-11-04

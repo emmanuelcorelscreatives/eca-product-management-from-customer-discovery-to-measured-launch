@@ -1,0 +1,16 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 12: Guided build: Interviews and evidence synthesis
+Resource: Practice interview turns
+Purpose: Constructed source material to paste into the Sources tab. Each tab-separated line is one transcript turn; these are practice accounts, not collected interviews.
+
+Participant	Turn	Interview question	Participant response
+V01	T1	Tell me about the last shift change before Saturday's food drive.	On Thursday one volunteer texted that they couldn't do the morning shift. I opened my spreadsheet and texted two people; one replied that night.
+V01	T2	What happened after the reply?	I changed the spreadsheet, then messaged the group. The first volunteer still arrived at the old time because they hadn't seen my update.
+V01	T3	What did that cost you?	I spent about twenty minutes sorting it out on site. I don't know how often it happens.
+V02	T1	Walk me through your most recent change.	I put an open shift in our group chat on Monday; three people responded, and I wrote the confirmed name into the sheet Tuesday.
+V02	T2	How did you pick?	The first person who replied was trained for setup, so I confirmed with them before changing the sheet.
+V02	T3	What got in your way?	It was manageable. I had to check training before I could say yes; I wouldn't want anyone to claim a slot without that check.
+V03	T1	Tell me about the last time someone couldn't make a shift.	On Friday someone called me. I called our standby volunteer and wrote the new name on the printout at check-in.
+V03	T2	Why call?	Several volunteers don't use the group chat. A call reaches the standby person quickly.
+V03	T3	How did it go?	It was straightforward. The printout was enough for that small event.
+
+Verified course plan date: 2026-11-04

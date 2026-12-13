@@ -1,0 +1,30 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 28: Requirements
+Resource: Journey and acceptance-outcome worksheet
+Purpose: Turn a selected first-release scope into reviewable journeys and observable success and failure outcomes.
+
+SELECTED FIRST-RELEASE SCOPE
+What is included? ____________________
+What is excluded? ____________________
+
+Copy this block for each key journey.
+JOURNEY: ____________________
+Person and situation: ____________________
+Goal: ____________________
+Meaningful steps, in order: 1. __________ 2. __________ 3. __________
+Successful outcome: After [action], [person] can observe __________; anyone else affected can observe __________.
+Incomplete or conflicting case: If __________, the outcome is __________ rather than a misleading success.
+
+REVIEW
+Can someone check each outcome without guessing what it means? ____
+Does each outcome belong to a journey in the selected scope? ____
+Have I kept the outcome separate from a particular technical implementation? ____
+Can people distinguish a request or offer from a confirmation? ____
+Have I stated what happens in at least one relevant failure case? ____
+
+ILLUSTRATIVE EXAMPLE
+Scope: A community-workshop coordinator shares one uncovered shift with invited volunteers. A volunteer offers to cover it; the coordinator confirms one person. Recurring schedules, automatic assignment, and changes after confirmation are excluded.
+Journey 1: The coordinator supplies the shift’s date, time, location, and role and makes the opening available. Outcome: Invited volunteers can identify those details and see that the shift is open. If a required detail is missing, the opening is not presented as ready to cover and the coordinator can identify what needs attention.
+Journey 2: An invited volunteer sees the details and offers to cover the open shift. Outcome: The coordinator can identify the offer; the volunteer can tell it awaits confirmation. If the shift is already covered, the volunteer cannot gain an apparent offer or confirmation for it.
+Journey 3: The coordinator reviews offers and confirms one volunteer. Outcome: One volunteer is identified as confirmed, and involved people can distinguish the covered shift from an open one. A second offer does not appear confirmed for that same opening.
+
+Verified course plan date: 2026-11-04

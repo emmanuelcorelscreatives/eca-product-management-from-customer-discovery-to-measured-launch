@@ -1,0 +1,126 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 24: Guided build: Metrics and opportunity sizing
+Resource: Service request metrics case: cell-by-cell worksheet
+Purpose: Recreate the illustrative metric tree, baseline, event definitions, scenario inputs, formulas, and independent check in a spreadsheet.
+
+Create one sheet named Service request metrics case. Enter the following cell contents. Numbers are illustrative practice inputs, not measured claims about an operating business.
+
+A1: Metric tree and baseline
+A2: Customer outcome
+B2: More eligible requests receive a first reply within one business day
+A3: Population
+B3: Eligible inbound requests received during the month
+A4: Primary outcome
+B4: Eligible requests replied to within one business day / eligible requests
+A5: Reach
+B5: Share of eligible requests handled by adopting teams
+A6: Behavior
+B6: Share of otherwise late requests in adopting teams converted to timely replies
+A7: Commercial link
+B7: Additional completed bookings x contribution per completed booking
+A8: Guardrails
+B8: Opt-outs / eligible requests; share of request IDs missing a sent timestamp
+
+A10: Example baseline: one 30-day request-arrival cohort
+A11: Eligible requests/month
+B11: 1000
+C11: Illustrative aggregate; same 30-day arrival cohort
+A12: Timely first replies/month
+B12: 420
+C12: Illustrative aggregate; same arrival cohort
+A13: Completed bookings/month
+B13: 280
+C13: Illustrative aggregate; request-level linkage unavailable
+A14: Timely reply rate
+B14: =B12/B11
+A15: Untimely requests
+B15: =B11-B12
+A16: Baseline note
+B16: Illustrative aggregate; historical business-day clock cannot be audited here; requests, replies, and bookings are not joined. The 280 bookings do not establish a causal reply-time effect.
+
+A18: Proposed event definitions
+A19: request_received
+B19: One eligible inbound request; unique request ID, received timestamp, channel, team ID
+A20: first_reply_sent
+B20: First outbound reply for request ID; sent timestamp and channel; deduplicate repeated sends
+A21: booking_completed
+B21: Request ID and completion timestamp; assess within 30 days of request
+A22: opt_out_recorded
+B22: Request ID, timestamp, and necessary status only
+A23: Measurement window
+B23: 30-day arrival cohort; reply deadline uses each team's published business schedule; booking completion within 30 days of request
+A24: Instrumentation status
+B24: Proposed definitions; example baseline is an aggregate, not a reconstructed event log
+
+A26: Case inputs
+B26: Low
+C26: Middle
+D26: High
+E26: Meaning and status
+A27: Adopting share
+B27: 0.35
+C27: 0.35
+D27: 0.35
+E27: Assumption; fraction of eligible requests belonging to adopting teams
+A28: Late-to-timely conversion
+B28: 0.10
+C28: 0.25
+D28: 0.40
+E28: Assumption; fraction of late requests in adopting teams newly receiving a timely reply
+A29: Incremental booking rate
+B29: 0.05
+C29: 0.10
+D29: 0.15
+E29: Assumption; extra bookings per converted request, not inferred from the aggregate baseline
+A30: Completion share
+B30: 0.70
+C30: 0.80
+D30: 0.90
+E30: Assumption; fraction of extra bookings completed
+A31: Contribution per completed booking ($)
+B31: 80
+C31: 80
+D31: 80
+E31: Assumption; after direct variable costs
+A32: Monthly operating cost ($)
+B32: 250
+C32: 250
+D32: 250
+E32: Assumption
+A33: One-time setup cost ($)
+B33: 2500
+C33: 2500
+D33: 2500
+E33: Assumption
+A34: Months
+B34: 12
+C34: 12
+D34: 12
+E34: Assumes steady monthly volume and inputs
+
+A36: Case calculations
+A37: Late requests in adopting teams/month
+B37: =$B$15*B27
+A38: Converted to timely/month
+B38: =B37*B28
+A39: Incremental bookings/month
+B39: =B38*B29
+A40: Completed bookings/month
+B40: =B39*B30
+A41: Monthly contribution ($)
+B41: =B40*B31
+A42: Year-one net ($)
+B42: =B41*B34-B32*B34-B33
+A43: Break-even completed bookings/month
+B43: =(B32+B33/B34)/B31
+
+Select B37:D43, then use Fill right. The formulas in columns C and D must refer to their own scenario columns while continuing to use $B$15 for the baseline.
+
+A45: Independent middle-case net ($)
+C45: =580*0.35*0.25*0.10*0.80*80*12-250*12-2500
+D45: -1602.4
+A46: Formula minus independent check
+C46: =C42-C45
+
+Expected arithmetic from these inputs: B14 = 0.42; B15 = 580. In the middle case C37:C42 = 203, 50.75, 5.075, 4.06, 324.8, -1602.4. Year-one net B42:D42 = -4817.92, -1602.4, 5023.52. Break-even B43:D43 is approximately 5.729166667; C46 = 0. These are calculated example outputs, not observed business results.
+
+Verified course plan date: 2026-11-04

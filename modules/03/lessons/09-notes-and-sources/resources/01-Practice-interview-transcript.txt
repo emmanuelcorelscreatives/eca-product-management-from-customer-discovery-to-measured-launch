@@ -1,0 +1,20 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 9: Notes and sources
+Resource: Practice interview transcript
+Purpose: A fictional, numbered source document for practicing precise note references.
+
+Save as I-03-transcript.txt in a location appropriate for restricted research material.
+
+01 Interviewer: Think of the last equipment request you handled. What was happening?
+02 Participant: I handle equipment requests for eight people at Site 14.
+03 Participant: Last week, a monitor broke and I needed a replacement.
+04 Participant: I posted the request in team chat and entered it in our shared spreadsheet.
+05 Interviewer: What happened after you submitted it?
+06 Participant: I looked at the spreadsheet the next morning. The status was blank.
+07 Participant: I sent one follow-up because I couldn't tell who had it.
+08 Interviewer: What did you do while you waited?
+09 Participant: I used a spare monitor for the day.
+10 Interviewer: What happened after that?
+11 Participant: The request was approved later that afternoon in the chat.
+12 Participant: I didn't see who updated the spreadsheet.
+
+Verified course plan date: 2026-11-04

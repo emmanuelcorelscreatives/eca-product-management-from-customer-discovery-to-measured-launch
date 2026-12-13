@@ -1,0 +1,29 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 22: Opportunity estimate
+Resource: Opportunity range worksheet
+Purpose: Provide the worked inputs, cell formulas, and checks so the opportunity estimate can be rebuilt and challenged.
+
+Worked example: self-service appointment rescheduling. Unit: eligible requests per week. Illustrative planning limit: no more than 400 eligible requests per week. All numeric inputs below are assumptions for this exercise, not observations.
+
+Enter these values in a spreadsheet:
+A1 Input | B1 Low | C1 High | D1 Basis
+A2 Weekly eligible requests | B2 200 | C2 400 | D2 Assumption; planning limit 400 requests/week
+A3 Self-service completion share | B3 15% | C3 35% | D3 Assumption; share of eligible requests
+A4 Staff minutes saved per completion | B4 3 | C4 6 | D4 Assumption; net minutes per completion
+A5 Completed self-service requests | B5 =B2*B3 | C5 =C2*C3
+A6 Staff minutes saved per week | B6 =B5*B4 | C6 =C5*C4
+A7 Staff hours saved per week | B7 =B6/60 | C7 =C6/60
+
+Expected worked-example results: row 5, 30 to 140 completed requests; row 6, 90 to 840 minutes; row 7, 1.5 to 14 hours per week. These are modeled outcomes under the stated assumptions.
+
+Sensitivity comparison, holding eligible requests and minutes saved constant:
+A10 Eligible requests | B10 300 | C10 300
+A11 Minutes saved per completion | B11 4 | C11 4
+A12 Self-service completion share | B12 =B3 | C12 =C3
+A13 Staff minutes saved per week | B13 =B10*B11*B12 | C13 =C10*C11*C12
+A14 Staff hours saved per week | B14 =B13/60 | C14 =C13/60
+A15 Difference in hours | C15 =C14-B14
+Expected sensitivity results: 3 versus 7 hours per week; difference, 4 hours. If C3 changes to 25%, C7 becomes 10 hours and C15 becomes 2 hours. Restore C3 to 35% for the original comparison.
+
+For your own case: define the eligible population and time period; note any capacity limit; label each input observed or assumed; name the denominator of every percentage; check that units carry through each multiplication; vary one consequential assumption while the others stay fixed; and state what benefit the result does and does not include.
+
+Verified course plan date: 2026-11-04

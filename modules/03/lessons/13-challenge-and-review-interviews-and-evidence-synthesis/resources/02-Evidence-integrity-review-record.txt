@@ -1,0 +1,32 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 13: Challenge and review: Interviews and evidence synthesis
+Resource: Evidence integrity review record
+Purpose: Gives students a reusable record for a source check and includes completed answers for both practice cases.
+
+BLANK RECORD
+Insight as written:
+Source locator:
+Expected traceability result — what the source would need to show for the insight to hold:
+Observed traceability result — what the cited passage actually says, with relevant context:
+Corrected insight or visibly uncertain interpretation:
+Action and reason:
+Post-edit citation check:
+
+COMPLETED P03 RECORD
+Insight as written: Customers rely on automatic board alerts instead of checking email to track requests.
+Source locator: P03, 06:10–06:38.
+Expected traceability result: The cited exchange supports a general reliance on automatic alerts in place of email checks.
+Observed traceability result: P03 reports still checking email, opening the board twice on one Tuesday with a deadline, and remembering to check without receiving a notification for those checks.
+Corrected insight: For one request with a Tuesday deadline, P03 reported checking the shared board twice on their own while still checking email; they did not receive a notification for those checks. [P03, 06:10–06:38]
+Action and reason: Replace the original; it generalizes one occasion and contradicts the cited passage about alerts and email.
+Post-edit citation check: The corrected sentence matches the cited P03 exchange and retains its locator.
+
+COMPLETED P04 RECORD
+Insight as written: Phone users cannot access the board, so they always message the coordinator.
+Source locator: P04, 04:20–04:43.
+Expected traceability result: The cited answer establishes a general phone-access barrier and an always-used response.
+Observed traceability result: P04 reports messaging the coordinator on Thursday while using a phone; the board link was bookmarked on their work computer. P04 does not report attempting and failing to open the board on the phone.
+Corrected insight: P04 reported messaging the coordinator rather than opening the board on Thursday while using a phone; the board link was bookmarked on their work computer. [P04, 04:20–04:43]
+Action and reason: Replace the original; the cited answer supports one reported choice, not a general access barrier or an always-used workaround.
+Post-edit citation check: The corrected sentence matches the cited P04 answer and retains its locator.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,37 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 15: Alternatives
+Resource: Alternatives comparison worksheet
+Purpose: A reusable comparison grid with a completed practice example.
+
+DESIRED OUTCOME
+Write the customer’s desired change, including the relevant situation and any deadline supported by your discovery evidence:
+____________________________________________________________
+
+COMPARISON GRID
+For each option, fill in: Option | Path to desired outcome | Customer action required | Work for the person managing the process | Basis or gap.
+
+1. Keep the current routine: _________________________________
+   Path: __________________ Customer action: __________________
+   Managing work: __________ Basis or gap: _____________________
+
+2. Another workaround customers use or could readily use: _____
+   Path: __________________ Customer action: __________________
+   Managing work: __________ Basis or gap: _____________________
+
+3. Relevant competing approach: ______________________________
+   Path: __________________ Customer action: __________________
+   Managing work: __________ Basis or gap: _____________________
+
+4. Proposed approach: ________________________________________
+   Path: __________________ Customer action: __________________
+   Managing work: __________ Basis or gap: _____________________
+
+PRACTICE EXAMPLE
+Desired outcome: By Thursday afternoon, know who confirmed each weekend shift without repeatedly asking.
+Keep current routine: group text and paper roster | Replies copied by coordinator | Reply to text | Ask again; transfer and check replies | Practice-case assumption; check notes.
+Shared Google Sheet: shared roster if entries stay current | Open and update sheet | Set up access; check unclear edits | Sharing capability documented; group usage unknown.
+SignUpGenius sign-up: slots and confirmations offered | Use sign-up link | Set up slots; check participation | Publicly described capability; fit for this group unknown.
+Proposed text-to-roster idea: target is reviewed confirmations | Reply to text; details untested | Review uncertain replies | Concept; outcome untested.
+
+Before using your own grid, check that each row answers the same outcome question. Label a customer observation with its source in your notes; label a product capability separately; leave customer behavior unknown when you have not observed it. If doing nothing means keeping the current workaround, use one row rather than counting it twice. Do not assign a winner merely because one option has more features.
+
+Verified course plan date: 2026-11-04

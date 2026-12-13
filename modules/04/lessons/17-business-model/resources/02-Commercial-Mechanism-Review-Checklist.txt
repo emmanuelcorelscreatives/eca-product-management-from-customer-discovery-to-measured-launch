@@ -1,0 +1,43 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 17: Business model
+Resource: Commercial Mechanism Review Checklist
+Purpose: Check whether a business model hypothesis clearly connects customer value, payment, and business value without presenting assumptions as proven results.
+
+COMMERCIAL MECHANISM REVIEW
+
+[ ] The customer outcome is specific enough to show what useful change the product may create.
+
+[ ] The user is named.
+
+[ ] The buyer is named.
+
+[ ] The payer is named.
+
+[ ] The description states what creates a charge.
+
+[ ] The payment pattern or cadence is clear.
+
+[ ] At least one alternative charging mechanism was considered.
+
+[ ] The selected charging unit has a plausible relationship to customer value.
+
+[ ] The charging unit is understandable and reasonably controllable from the customer’s perspective.
+
+[ ] The mechanism does not obviously discourage the behavior that creates value.
+
+[ ] Customer benefit and business benefit are written separately.
+
+[ ] The path from product use to customer benefit is visible.
+
+[ ] The path from customer benefit to continued payment is visible.
+
+[ ] Buyer authority, purchasing process, adoption, renewal, and delivery conditions are listed as assumptions where appropriate.
+
+[ ] The wording uses terms such as "may", "could", and "if" when the commercial result is not established.
+
+[ ] The description does not treat customer interest as proof of purchasing approval.
+
+[ ] The description does not present a familiar charging model as correct merely because other software products use it.
+
+[ ] The final statement can be read aloud and understood without additional explanation.
+
+Verified course plan date: 2026-11-04

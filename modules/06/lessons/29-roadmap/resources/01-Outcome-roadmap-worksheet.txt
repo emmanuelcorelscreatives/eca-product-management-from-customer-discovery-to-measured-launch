@@ -1,0 +1,15 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 29: Roadmap
+Resource: Outcome roadmap worksheet
+Purpose: A copyable example and blank structure for sequencing learning, delivery, dependencies, and changes in direction.
+
+Copy the tab-separated example into cell A1 of a blank spreadsheet.
+
+Stage	Outcome	Evidence to proceed	Depends on	If blocked
+A - Now	Confirm open-shift ownership matters	Prior discovery supports ownership as the problem	Selected problem and scope	Revisit the problem, not the build
+B - Next	Confirm or repair roster and eligibility rules	Roster and eligibility rules usable	A; access to roster and rules	Resolve roster or rules before delivery
+C - If ready	Deliver one confirmed claim	Single shift has one confirmed eligible owner	A; B; one-shift requirements	Fix the one-shift flow before expansion
+D - Later	Reduce repeat-shift coordination	Repeat need persists; added flow reduces handoffs	C; evidence of repeat need	Keep recurring shifts out of scope
+
+For your own product, replace the example rows. Put the nearest consequential learning decision first. Name a condition that permits each subsequent commitment. Use the Depends on column to trace prerequisites, and the If blocked column to show how the sequence changes. Treat later delivery as conditional rather than promised.
+
+Verified course plan date: 2026-11-04

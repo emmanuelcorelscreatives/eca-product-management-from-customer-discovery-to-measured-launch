@@ -1,0 +1,118 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 17: Business model
+Resource: Business Model Hypothesis Worksheet
+Purpose: Connect a proposed customer benefit to a plausible charging mechanism and possible business benefit while keeping the required assumptions visible.
+
+BUSINESS MODEL HYPOTHESIS
+
+Sentence frame
+If the product creates [customer outcome], [buyer] may pay through [charging mechanism], creating [business benefit], provided that [conditions] hold.
+
+1. CUSTOMER VALUE
+Customer segment and situation:
+
+Proposed customer outcome:
+
+Value-producing behavior or event:
+
+2. COMMERCIAL ROLES
+User:
+
+Buyer:
+
+Payer:
+
+If one person or organization fills more than one role, explain why:
+
+3. CANDIDATE CHARGING MECHANISMS
+Candidate A:
+What creates the charge:
+Connection to customer value:
+Possible drawback:
+
+Candidate B:
+What creates the charge:
+Connection to customer value:
+Possible drawback:
+
+Candidate C, if useful:
+What creates the charge:
+Connection to customer value:
+Possible drawback:
+
+4. SELECTED MECHANISM
+Charging unit:
+
+Payment pattern or cadence:
+
+Why this unit has a plausible relationship to customer value:
+
+Why the buyer could understand or anticipate the charge:
+
+5. CUSTOMER-TO-BUSINESS VALUE CHAIN
+Customer situation → Product use → Customer benefit → Buyer decision → Business benefit
+
+Write the chain:
+
+Customer benefit:
+
+Possible business benefit:
+
+6. CONDITIONS AND ASSUMPTIONS
+What must be true about repeated customer need:
+
+What must be true about adoption and continued use:
+
+What must be true about the buyer and purchasing process:
+
+What must be true about the charging unit:
+
+What must be true about perceived value and renewal:
+
+What must be true about delivery, support, and operating costs:
+
+Other material condition:
+
+7. SUPPORTED INPUTS AND COMMERCIAL ASSUMPTIONS
+Supported customer inputs:
+
+Commercial assumptions that remain:
+
+8. COMPLETE DESCRIPTION
+If [product] repeatedly helps [customer or user] achieve [customer outcome], [buyer] may approve [charging mechanism]. This could create [business benefit] while [continuation condition]. The mechanism depends on [material assumptions].
+
+COMPLETED EXAMPLE: SLOTSIGNAL
+
+Customer value:
+Scheduling staff can offer eligible last-minute openings to suitable wait-list patients and refill those openings with less manual calling.
+
+User:
+Scheduling employee.
+
+Buyer:
+Operations leader.
+
+Payer:
+Dental group.
+
+Candidate mechanisms:
+A recurring fee for each staff account; a recurring fee for each active clinic location; a charge for each wait-list offer sent; or a charge for each appointment attributed to SlotSignal.
+
+Selected mechanism:
+A recurring fee for each active clinic location.
+
+Customer-to-business value chain:
+Repeated cancellation → Staff use SlotSignal → Opening is offered and accepted → Clinic experiences the proposed benefit → Buyer renews or adds a location → SlotSignal receives recurring revenue.
+
+Customer benefit:
+Less manual work and better use of openings.
+
+Possible business benefit:
+Recurring revenue and possible account expansion.
+
+Conditions and assumptions:
+Enough eligible cancellations for the problem to recur; staff adopt the workflow; patient communication follows clinic consent and communication practices; SlotSignal works reliably with the scheduling process; the buyer understands the charge and can complete the purchase; perceived value remains sufficient for renewal; and delivery, support, and operating costs remain workable.
+
+Complete description:
+If SlotSignal repeatedly helps a clinic location refill eligible cancellations with less manual calling, the dental group’s operations leader may approve a recurring subscription for each active clinic location. SlotSignal could receive recurring revenue while the locations remain active and the buyer continues to perceive enough value. Purchasing approval, adoption, perceived value, attribution, delivery cost, and renewal behavior remain assumptions.
+
+Verified course plan date: 2026-11-04

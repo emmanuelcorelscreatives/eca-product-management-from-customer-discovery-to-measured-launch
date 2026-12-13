@@ -1,0 +1,166 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 5: Ethical research
+Resource: Ethical research participation and data-minimization worksheet
+Purpose: Create a clear participation plan and decide which information the planned research will and will not collect.
+
+ETHICAL RESEARCH PARTICIPATION AND DATA-MINIMIZATION WORKSHEET
+
+1. RESEARCH SUMMARY
+Research question:
+[Paste the existing research question.]
+
+Participant group:
+[Describe the intended adult participant group.]
+
+Research activity and expected duration:
+[Example: One 30-minute video conversation.]
+
+Fictional or real:
+[ ] This work uses only supplied fictional materials.
+[ ] This plan may be used for an optional interview with a real person.
+
+If real people will participate, list any required organizational research, privacy, ethics, or legal review:
+[Review process and owner]
+
+2. INFORMED INVITATION
+Complete each line in plain language.
+
+Purpose:
+You are invited to participate in [activity] about [topic and purpose].
+
+What will happen:
+During the activity, [brief description].
+
+Duration:
+The activity will take approximately [time].
+
+Recording:
+[No audio or video will be recorded. / Audio or video will be recorded for the following specific purpose: ________.]
+
+Written notes or other collection:
+[Describe what will be collected.]
+
+Use of information:
+The project team will use the information to [specific research or product decision].
+
+Who can access it:
+[Roles or team]
+
+Compensation:
+[Amount and delivery terms, or state that there is no payment.]
+
+Possible discomfort or risk:
+[Describe any foreseeable discomfort in simple language.]
+
+Direct benefit:
+[Describe an expected benefit accurately, or state that there may be no direct benefit.]
+
+Research contact:
+[Name or team and contact route]
+
+3. PARTICIPANT CHOICE
+Include statements covering each choice:
+
+[ ] Participation is optional.
+[ ] The invitation may be declined.
+[ ] Any question may be skipped.
+[ ] The participant may request a pause.
+[ ] The participant may stop the activity.
+[ ] Declining or stopping has no stated penalty or loss of service.
+[ ] The participation confirmation is affirmative rather than assumed.
+
+Confirmation method:
+[Reply, checkbox, form, signature, or another approved method]
+
+Could the recruiter control the participant’s employment, grade, care, contract, account, or access to a service?
+[Yes or no]
+
+If yes, how will pressure be reduced?
+[Neutral recruiter, private response route, no reporting to the authority figure, or another appropriate practice]
+
+4. RECORDING AND ONGOING PERMISSION
+Opening confirmation:
+Before we begin, is it okay if I [take written notes / perform the approved collection]? [State clearly whether recording will occur.]
+
+If recording is planned, specify:
+Purpose:
+[Why recording is necessary]
+
+Access:
+[Who can access it]
+
+Deletion point:
+[Date or event]
+
+Alternative if the participant declines recording:
+[Unrecorded participation, another collection method, or inability to continue if recording is genuinely essential]
+
+5. DATA INVENTORY
+For every possible item, complete all three columns. Remove any item without a specific research purpose.
+
+Data item | Why it is needed | Plan
+Contact information | [Scheduling or follow-up purpose] | [Collect separately / Do not collect]
+Research experience or behavior | [Connection to research question] | [Collect / Do not collect]
+Contextual category | [Why the context changes interpretation] | [Collect exact value / Collect broad range / Do not collect]
+Full legal name | [Purpose] | [Collect / Do not collect]
+Employer, school, or client name | [Purpose] | [Collect / Do not collect]
+Exact location | [Purpose] | [Collect / Collect broad area / Do not collect]
+Exact income or financial details | [Purpose] | [Collect / Collect broad range / Do not collect]
+Sensitive characteristic | [Purpose] | [Collect / Collect broad category / Do not collect]
+Audio or video recording | [Purpose] | [Collect / Do not collect]
+Screenshots, messages, calendars, or documents | [Purpose] | [Collect / Do not collect]
+Third-party information | [Purpose] | [Collect / Do not collect]
+Other: ________ | [Purpose] | [Plan]
+
+6. UNNECESSARY INFORMATION
+Phrase for redirecting unnecessary personal details:
+Please leave out [the person’s name or unnecessary detail]; the situation is enough for this research.
+
+What will the researcher do if unnecessary information is volunteered?
+[Do not copy it, remove it where permitted, or follow the approved handling process.]
+
+7. DATA HANDLING
+Contact information storage:
+[Location or approved system]
+
+How contact information is separated from research responses:
+[Method]
+
+Research material storage:
+[Location or approved system]
+
+Authorized access:
+[Roles or named team]
+
+Contact information deletion point:
+[Date or event]
+
+Research material deletion point:
+[Date or event]
+
+Participant identity statement the team can truthfully honor:
+[Example: The participant’s name will not appear in the research summary.]
+
+8. FINAL PARTICIPATION CHECK
+[ ] The purpose is understandable.
+[ ] The activity and duration are stated.
+[ ] Recording is clearly stated.
+[ ] The use of information is explained.
+[ ] Access to the information is explained.
+[ ] Compensation or lack of compensation is stated.
+[ ] Foreseeable discomfort is stated.
+[ ] A contact route is provided.
+[ ] The participant can decline, skip, pause, or stop.
+[ ] No hidden consequence is attached to declining.
+
+9. FINAL MINIMUM-DATA CHECK
+[ ] Every collected item connects to the research question.
+[ ] A less precise value is used when it is sufficient.
+[ ] Unnecessary identifiers are excluded.
+[ ] Unnecessary third-party information is excluded.
+[ ] Contact information is separated from research responses.
+[ ] Recording is omitted unless it has a defined purpose.
+[ ] Access is limited to named roles.
+[ ] Specific deletion points are defined.
+[ ] Every promise in the invitation can be honored.
+
+Verified course plan date: 2026-11-04

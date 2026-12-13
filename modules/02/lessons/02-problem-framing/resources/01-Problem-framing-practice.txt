@@ -1,0 +1,21 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 2: Problem framing
+Resource: Problem framing practice
+Purpose: Help you rewrite one proposed feature as an investigable customer difficulty.
+
+Your proposed feature: ____________________
+
+What is someone trying to do when this idea becomes relevant? ____________________
+
+What difficulty might occur at that moment? ____________________
+
+What happens as a result that you could notice? ____________________
+
+Write one working statement: When ____________________, ____________________ may ____________________, leaving ____________________.
+
+Check your sentence: Does it describe a specific situation? Does it name a difficulty rather than a missing feature? Is the consequence recognizable? Have you avoided treating an untested possibility as a finding?
+
+Worked example
+Proposed feature: Build a self-service workshop booking-change page.
+Working problem statement: When someone needs to move a booked workshop to a different date, confirming a place on another date may take multiple messages, leaving the new date unconfirmed while they make plans.
+
+Verified course plan date: 2026-11-04

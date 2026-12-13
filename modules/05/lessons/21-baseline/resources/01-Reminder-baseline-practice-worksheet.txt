@@ -1,0 +1,32 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 21: Baseline
+Resource: Reminder baseline practice worksheet
+Purpose: Supply a clearly synthetic weekly export and a baseline record that can be pasted into Google Sheets for the lesson demonstration.
+
+Synthetic practice data; not real customer or company results. Snapshot date: 2026-11-02. Weeks use UTC. The export status is supplied with the practice data, not independently audited.
+
+COPY BLOCK 1 INTO GOOGLE SHEETS CELL A1 (tab-separated):
+Week starting (UTC)	Eligible appointments	Recorded confirmations within 24h	Export status
+Week of 2026-10-05	120	42	Complete
+Week of 2026-10-12	130	52	Complete
+Week of 2026-10-19	110	44	Complete
+Week of 2026-10-26	125	50	Incomplete: confirmation feed late
+
+After pasting, leave row 6 blank. Enter in A7: Eligible appointments, included weeks. Enter in A8: Recorded confirmations, included weeks. Enter in A9: Recorded confirmation share.
+Enter in B7: =SUMIF(D2:D5,"Complete",B2:B5)
+Enter in B8: =SUMIF(D2:D5,"Complete",C2:C5)
+Enter in B9: =B8/B7
+Format B9 with custom number format 0.0%.
+
+COPY BLOCK 2 INTO GOOGLE SHEETS CELL A11 (tab-separated):
+Definition	Recorded confirmations within 24h of scheduled reminder / appointments marked reminder-eligible
+Source	Synthetic weekly reminder export supplied for practice; snapshot 2026-11-02
+Population	Appointments marked reminder-eligible in export; not unique people
+Included period	2026-10-05 to 2026-10-25 (UTC); rows marked Complete
+Excluded week	2026-10-26 to 2026-11-01; confirmation feed late
+Coverage caveat	Complete is an export status, not an independent audit
+Not checkable	No appointment IDs or event timestamps: duplicates, eligibility, 24-hour matching
+Does not show	Attendance, customer reasons, causal effect, or future behavior
+
+Calculation check for this synthetic fixture: included eligible appointments = 360; included recorded confirmations = 138; recorded confirmation share = 38.3% when displayed to one decimal place. Do not include the incomplete week in either total.
+
+Verified course plan date: 2026-11-04

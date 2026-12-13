@@ -1,0 +1,7 @@
+{
+  "scenario": "Synthetic directory integration unavailable",
+  "intended_recipient_identifiable": false,
+  "recipient_authorization_verified": false,
+  "manual_fallback_confirmed": true,
+  "proposed_outcome": "Intended recipient explicitly acknowledges; pending and confirmed states remain distinct"
+}

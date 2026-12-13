@@ -1,0 +1,96 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 18: Guided build: Value proposition and positioning
+Resource: Value proposition build worksheet
+Purpose: Fictional practice inputs, a reusable template, and the complete worked document for following the demonstration.
+
+PRACTICE CASE — FICTIONAL
+The following records were invented for this exercise. They are not real interviews or evidence about an actual product.
+
+Source inputs
+S1 — Fictional event coordinator account: Used a spreadsheet for volunteer assignments and group chat for changes. During one event, searched chat to confirm which assignment was latest.
+S2 — Fictional shift lead account: Used a printed roster and group chat. A late change appeared in chat, while the printed copy still showed the old assignment.
+S3 — Fictional organizer account: A shared spreadsheet worked well when shifts rarely changed; did not want another tool for that situation.
+
+REUSABLE TEMPLATE
+Source inputs
+[Source label — relevant account, with enough context to check the claim]
+
+Audience and desired outcome
+[Customer and situation] want [customer-relevant change]. Sources: [labels]. Proposed focus or assumption: [if applicable].
+
+Value proposition draft
+For [customer in situation], [proposed offer] could [specific benefit] by [plausible capability].
+
+Alternatives comparison
+[Actual workaround or competing approach]
+Works well: [strength]
+Limitation in this situation: [source-backed difficulty or explicitly marked assumption]
+Proposed difference: [hypothesis]
+Effort or tradeoff of switching: [hypothesis]
+[Repeat for at least one more actual alternative.]
+
+Positioning draft
+[Offer and audience]. Unlike [relevant alternative], it is designed to [credible difference], so [customer benefit].
+
+Possible behavior change
+Current action: [what the customer does today]. Proposed action: [what the customer would do instead]. Conditions for switching: [what must be true].
+
+Commercial mechanism hypothesis
+[Who might pay] could pay if [valuable improvement] outweighs [fee and adoption effort]. [Who uses it] would receive the benefit.
+
+Expected versus observed
+Expected: [behavior predicted if the proposed value is real].
+Observed: [what the source records actually show, with labels].
+
+WORKED DOCUMENT — FICTIONAL CASE
+Source inputs
+S1 — Fictional event coordinator account: Used a spreadsheet for volunteer assignments and group chat for changes. During one event, searched chat to confirm which assignment was latest.
+S2 — Fictional shift lead account: Used a printed roster and group chat. A late change appeared in chat, while the printed copy still showed the old assignment.
+S3 — Fictional organizer account: A shared spreadsheet worked well when shifts rarely changed; did not want another tool for that situation.
+
+Audience and desired outcome
+Community-event coordinators managing volunteer assignments that change close to an event want people checking shifts to see the latest assignment without reconciling chat messages and older copies.
+
+Value proposition draft
+For community-event coordinators handling late volunteer-shift changes, a shared shift board could put the latest assignment and a change record in one place, so shift leads can check an update without piecing it together from chat and an older roster.
+
+Alternatives comparison
+Spreadsheet plus group chat
+Works well: Familiar tools already used together in S1.
+Limitation in this situation: S1 searched chat to confirm the latest assignment.
+Proposed difference: A board might put current assignments and changes in one place.
+Effort or tradeoff of switching: The team would need to enter changes on the board and use it consistently.
+
+Printed roster plus group chat
+Works well: A printed copy can be carried and read without opening a tool.
+Limitation in this situation: In S2, the paper copy still showed the old assignment after a change appeared in chat.
+Proposed difference: A board might show the assignment and its change in the same place.
+Effort or tradeoff of switching: Shift leads would need access to the board and a habit of checking it.
+
+Shared spreadsheet for stable shifts
+Works well: S3 says it worked well when shifts rarely changed.
+Limitation in this situation: None established for S3's stable-shift situation.
+Proposed difference: The board's change record might matter if shifts begin changing more often.
+Effort or tradeoff of switching: Learning and maintaining another tool may outweigh any improvement for S3.
+
+Positioning draft
+A shared shift-update board for community-event coordinators dealing with late changes. Unlike a roster kept in one place while updates arrive elsewhere, it is designed to show the current assignment beside its change record, so shift leads have one place to check.
+
+Possible behavior change
+A coordinator who currently edits a spreadsheet and posts a separate chat update would enter a late change on the board and direct shift leads to check the board for their assignment. A shift lead would check there instead of treating an earlier printed or shared copy as final.
+Conditions: Easy access for both roles; reliable entry of changes; a shared understanding of where to check. These are requirements of the proposed change, not observed results.
+
+Commercial mechanism hypothesis
+An event organization could pay for the board if coordinating changing assignments becomes valuable enough to justify the fee and the work of adopting it. Coordinators and shift leads would use it; the organization would decide whether to pay.
+
+Expected versus observed
+Expected: For events with frequent late shift changes, some coordinators would move updates from separate chat messages and rosters into the board, and shift leads would use that board to check the current assignment.
+Observed in the practice sources: S1 searched chat to confirm an assignment; S2 had a printed copy that missed a chat update; S3 found a shared spreadsheet sufficient when changes were rare. No use of the proposed board is recorded.
+
+INDEPENDENT PRACTICE — ABOUT 60 MINUTES
+10 minutes: Preserve your synthesis inputs; select one audience and desired outcome.
+15 minutes: Draft one value proposition and compare at least two actual workarounds.
+15 minutes: Draft positioning and describe current versus proposed behavior, including switching effort.
+10 minutes: State who might pay and why the proposed change could justify it.
+10 minutes: Check every source label and separate expected behavior from observed behavior.
+
+Verified course plan date: 2026-11-04

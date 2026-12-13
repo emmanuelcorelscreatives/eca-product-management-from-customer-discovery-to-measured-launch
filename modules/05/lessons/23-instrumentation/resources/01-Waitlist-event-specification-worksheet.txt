@@ -1,0 +1,34 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 23: Instrumentation
+Resource: Waitlist event specification worksheet
+Purpose: A reusable event-definition and measure-coverage template matching the demonstration.
+
+EXAMPLE JOURNEY
+An eligible community-class waitlist account receives access to an offer, opens it, requests the seat, and receives either a confirmed booking or a rejection. The proposed value observation is a confirmed seat, not class attendance.
+
+EVENT SPECIFICATION
+Journey step | Event name | Fires when | Minimum context | What it answers | Source check
+Offer available | offer_available | Eligible offer saved and accessible to account | account_key; offer_id; event_id; timestamp; expires_at | Who had an opportunity to claim? | Proposed; verify
+Offer viewed | offer_opened | Offer displayed to account holder | account_key; offer_id; event_id; timestamp | Was the offer opened? | Proposed; verify
+Claim attempted | claim_requested | Service receives claim request for offer | account_key; offer_id; event_id; timestamp | Did the account try to claim? | Proposed; verify
+Seat booked | seat_confirmed | Waitlist claim commits booking to class schedule | account_key; offer_id; event_id; timestamp | Did the offer produce a confirmed seat? | Proposed; verify
+Claim rejected | claim_rejected | Service rejects claim request | account_key; offer_id; event_id; timestamp; reason_category | Why did an attempt fail? | Proposed; verify
+
+MEASURE DEFINITIONS
+Cohort: accounts whose first offer_available occurs during the chosen week. Use that first offer for each account in both measures.
+Adoption: accounts with claim_requested for their first offer within 24 hours of availability, divided by accounts in the cohort. Join on account_key and offer_id; count each account once.
+Value: accounts with seat_confirmed for their first offer within 24 hours of availability, divided by accounts in the cohort. Join on account_key and offer_id; count each account once.
+
+CHECK BEFORE USING A MEASURE
+For each event, identify the system record, when it is written, its owner, and whether the listed fields exist. Verify that seat_confirmed identifies bookings made through the waitlist claim. If a required event or join field is unavailable, mark the affected measure not derivable; do not infer it from unrelated bookings or from missing events.
+
+BLANK TEMPLATE
+Journey step | Event name | Fires when | Minimum context | What it answers | Source check
+[Opportunity to act] | [name] | [precise observable trigger] | [identifiers and time needed] | [question] | [record and owner to verify]
+[Customer action] | [name] | [precise observable trigger] | [identifiers and time needed] | [question] | [record and owner to verify]
+[Value outcome] | [name] | [precise observable trigger] | [identifiers and time needed] | [question] | [record and owner to verify]
+[Material failure, if needed] | [name] | [precise observable trigger] | [identifiers and time needed] | [question] | [record and owner to verify]
+Measure | Numerator event and population | Denominator event and population | Join and window | Derivable from verified records?
+[Adoption] | [action and eligible accounts] | [opportunity and eligible accounts] | [shared identifier and time limit] | [yes/no; reason]
+[Value] | [confirmed outcome and eligible accounts] | [opportunity and eligible accounts] | [shared identifier and time limit] | [yes/no; reason]
+
+Verified course plan date: 2026-11-04

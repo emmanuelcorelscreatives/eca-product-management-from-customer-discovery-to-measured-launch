@@ -1,0 +1,35 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 1: Course Introduction and Landing-Page Video
+Resource: Course Start Card
+Purpose: Keep the final project, eight-stage route, and personal starting checks together.
+
+COURSE START CARD
+
+Working example or project scenario: ______________________________
+
+Final project: A product brief and measured launch plan with a supporting evidence pack.
+Recommendation to consider: proceed / revise / stop.
+
+EIGHT-STAGE ROUTE
+1. Customer problem and discovery plan — What question needs investigation?
+2. Interviews and evidence synthesis — What observations support the account?
+3. Value proposition and positioning — Why might someone choose this change?
+4. Metrics and opportunity sizing — What would be measured, and which assumptions shape the estimate?
+5. Scope and prioritization — What belongs in the first release?
+6. Experiments and prototype validation — What was tested, and what can be concluded?
+7. Launch and operational readiness — How would a rollout be observed and supported?
+8. Capstone product decision — Does the recommendation fit the evidence and constraints?
+
+STARTING CHECKS
+[ ] I can read a business scenario, write notes, and explain a choice.
+[ ] I can open the supplied course materials and keep my working files.
+[ ] I have set aside time for independent practice.
+[ ] I understand that coding and live customer access are not required.
+[ ] If I choose to conduct interviews, participation will be consented and optional.
+[ ] I will label fictional or supplied exercise results as practice, not live deployment evidence.
+
+Tool or template tested: ______________________________
+Version tested, or date of template copy if no version is shown: ______________________________
+Access and permission or licence checked for my intended use: ______________________________
+Where I saved this card and my project work: ______________________________
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+{
+  "scenario": "Synthetic preparation readiness",
+  "prerequisites_verified": true,
+  "primary_coverage": true,
+  "backup_coverage": true,
+  "manual_route_ready": true,
+  "measurement_complete": true,
+  "false_acknowledgements": 0,
+  "duplicate_confirmed_owners": 0,
+  "unauthorized_owner_changes": 0
+}

@@ -1,0 +1,30 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 20: Outcome metrics
+Resource: Outcome measure and guardrails worksheet
+Purpose: Draft one customer-outcome measure, test whether it could mislead, and select two safeguards.
+
+Customer situation: ____________________
+Desired change and when it must be useful: ____________________
+Proposed product behavior change: ____________________
+
+Success measure name: ____________________
+Unit of analysis (person, task, shift, order, or other): ____________________
+Time window: ____________________
+Eligible group or denominator: ____________________
+What qualifies as success or the numerator: ____________________
+Decision this measure could inform: ____________________
+
+Activity-count check: Could the measure rise even if the customer’s difficulty remains? If so, revise it: ____________________
+
+Guardrail 1 — possible harm: ____________________
+Measure, eligible group, and warning direction: ____________________
+What I would investigate if it worsened: ____________________
+
+Guardrail 2 — displaced work or other hidden cost: ____________________
+Measure, eligible group, and warning direction: ____________________
+What I would investigate if it worsened: ____________________
+
+Worked example: For volunteer shifts starting in a selected week, measure the percentage with a volunteer confirmation by 5 p.m. local time on the preceding calendar day. Include shifts requiring volunteer staffing at that deadline and later-added shifts in the denominator, whether handled inside or outside the product. Count only on-time confirmations in the numerator. Watch the share of shifts that begin without the expected volunteer and the share requiring unplanned last-minute coordinator outreach. These are proposed definitions, not observed results.
+
+A useful product measure represents customer value and informs a decision; activity counts alone may not do so. ([amplitude.com](https://www.amplitude.com/books/north-star/about-north-star-framework?siteLocation=bottom-page&utm_source=openai)) Guardrails watch for important aspects of the experience that should not deteriorate while a primary measure improves. ([microsoft.com](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-during-experiment-stage/?utm_source=openai)) Defining the measure before interpreting movement helps avoid misleading conclusions. ([microsoft.com](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/?lang=fr-ca&utm_source=openai))
+
+Verified course plan date: 2026-11-04

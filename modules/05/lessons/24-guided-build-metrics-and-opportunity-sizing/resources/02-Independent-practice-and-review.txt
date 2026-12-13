@@ -1,0 +1,11 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 24: Guided build: Metrics and opportunity sizing
+Resource: Independent practice and review
+Purpose: Guide approximately 60 minutes of independent work and make the finished business case auditable.
+
+15 minutes — Write a customer outcome, eligible population, primary measure with numerator and denominator, proposed reach and behavior inputs, commercial link, and guardrails.
+15 minutes — Record the baseline period, source, cohort, units, missing linkage or timing detail, and the event definitions required to measure the tree. Do not treat association as a causal effect.
+20 minutes — Enter low, middle, and high assumptions with units and status; construct a formula chain from population through year-one net; state which values are observations and which are forecasts.
+10 minutes — Independently recompute one scenario from its written inputs; compare intermediate rows and the final number; explain which uncertain input most affects whether the estimate is useful for prioritization.
+Completion check: another person can find the baseline, reproduce every formula, identify each assumption, see the arithmetic check, and explain why the modeled range is not an observed return.
+
+Verified course plan date: 2026-11-04

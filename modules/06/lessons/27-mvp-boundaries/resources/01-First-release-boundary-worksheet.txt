@@ -1,0 +1,16 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 27: MVP boundaries
+Resource: First-release boundary worksheet
+Purpose: Help the student define a usable first-release slice and justify exclusions.
+
+Opportunity selected: [Name the opportunity.]
+Main assumption: [State the customer behavior that must occur for this approach to be worth pursuing.]
+Audience and moment: [Name the specific customer, situation, and existing way of handling it.]
+First-release boundary: [Describe one complete use, from the customer's starting point to an outcome they can use.]
+Needed for a fair test: [Name what must remain for the customer to complete that use safely and meaningfully.]
+Meaningful sign: [What customer action would you need to see? What weaker signal might be mistaken for it?]
+Excluded, with reasons: [List each appealing addition and explain why the selected use can work without it.]
+Boundary check: If you remove an included item, can the selected customer still complete the use that tests the assumption? If you add an excluded item, what necessary part of that use does it enable?
+
+Worked example: A small design studio sends one draft image to one invited client reviewer. The first release lets the studio send an access-controlled review link through existing email. The reviewer can inspect the image, approve it or request changes with a note, and the studio can find the decision attached to the draft. A recorded decision is the meaningful sign; a link opening is not. Multi-file galleries, multiple reviewers, automatic reminders, and Slack integration are excluded because this one-reviewer use does not depend on them.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+{
+  "scenario": "Synthetic poor outcome and unavailable support",
+  "prerequisites_verified": true,
+  "primary_coverage": false,
+  "backup_coverage": true,
+  "manual_route_ready": true,
+  "measurement_complete": true,
+  "false_acknowledgements": 1,
+  "duplicate_confirmed_owners": 0,
+  "unauthorized_owner_changes": 0
+}

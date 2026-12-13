@@ -1,0 +1,41 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 9: Notes and sources
+Resource: Source-linked interview notes worksheet
+Purpose: A reusable structure and completed practice example for making traceable, appropriately limited shared notes.
+
+BLANK WORKSHEET
+Source: [stable session label, not a name]
+Source file or record: [exact file name or stable record identifier; indicate restricted access where appropriate]
+Context: [relevant responsibility and situation, without unnecessary identifying detail]
+
+Observation 1: [one action or reported experience]
+Evidence 1: [source file or record, exact lines, section, or timestamp]
+
+Observation 2: [one action or reported experience]
+Evidence 2: [source file or record, exact lines, section, or timestamp]
+Quote 2, if useful: [exact words and source location]
+
+Unclear: [question the source leaves open]
+Evidence for uncertainty: [source location]
+
+BEFORE SHARING
+Check each observation against its cited passage. Remove names, contact details, and overly specific context that the intended readers do not need. A session label alone does not guarantee anonymity. Share source materials only with people authorized to use them.
+
+COMPLETED FICTIONAL EXAMPLE — save as I-03-notes.txt
+Source: I-03
+Source file: I-03-transcript.txt (restricted)
+Context: Handles equipment requests for a small team; recalling a replacement-monitor request.
+
+Observation 1: Posted the replacement-monitor request in team chat and entered it in a shared spreadsheet.
+Evidence 1: I-03-transcript.txt, lines 03–04.
+
+Observation 2: Saw a blank status the following morning; sent a follow-up because ownership was unclear to them.
+Evidence 2: I-03-transcript.txt, lines 06–07.
+Quote 2 (line 07): "I sent one follow-up because I couldn't tell who had it."
+
+Observation 3: Used a spare monitor while waiting; the request was approved later in the chat.
+Evidence 3: I-03-transcript.txt, lines 09–11.
+
+Unclear: Who was responsible for updating the spreadsheet status.
+Evidence for uncertainty: I-03-transcript.txt, line 12.
+
+Verified course plan date: 2026-11-04

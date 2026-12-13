@@ -1,0 +1,4 @@
+Opportunity	Basis	Possible extra on-time updates per week	Chance	Expected extra updates per week	Rough team-weeks	Expected updates per team-week	Main risk
+Status lost at shift handoff	Practice assumption	20	0.55		4		Handoff access
+Updates buried in messages	Practice assumption	15	0.70		2		Message habits
+Late pickup time changes	Practice assumption	20	0.35		5		Supplier dependency

@@ -1,0 +1,51 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 6: Guided build: Customer problem and discovery plan
+Resource: Office supplies scenario and completed discovery plan
+Purpose: Preserve the demonstration input and a complete example students can inspect or adapt.
+
+SCENARIO INPUT
+Proposed idea: shared request board.
+Setting: an office of roughly 20–80 people; one operations coordinator places a weekly supplies order.
+Possible request channels: chat and email.
+Possible tracking method: spreadsheet.
+Status: planning assumptions, not interview findings.
+
+DISCOVERY BRIEF
+Working customer difficulty: As a weekly office-supplies order approaches, an operations coordinator may have to reconcile requests scattered across chat, email, and a spreadsheet, leaving them unsure what has been captured.
+People to learn from: operations coordinators in offices of about 20–80 people who have personally placed a recurring supplies order.
+Relevant moment: the days before and just after a recent order.
+Possible current approach: requests in chat or email, followed by a spreadsheet or another list.
+Unknowns to investigate:
+1. How do requests reach the coordinator, and where are they recorded?
+2. What happens when a request is unclear, late, or absent from the order?
+3. How does the coordinator decide an order is ready to place?
+Decision informed: After interviews, decide whether this difficulty warrants more investigation and which part of the ordering process needs attention.
+Known before interviews: the proposed idea and planning scenario. Not yet known: how often the difficulty occurs, how coordinators handle it, and what consequences follow.
+Study boundary: the coordinator’s experience of collecting and checking requests around a recurring order.
+
+INTERVIEW PLAN
+Recruitment: Invite 5–6 people who personally placed a recurring office-supplies order in the past four weeks; seek more than one office or team.
+Scheduling check: Ask about their role and the date of their most recent order.
+Conversation length: 25 minutes.
+Participation and notes: Explain the topic, confirm willingness to participate, and record task-focused notes without colleagues’ names or copied private messages.
+Opening: I’d like to understand how your office-supplies orders actually happen. There are no right answers, and I’m interested in what worked as well as what was difficult. Please think of the most recent order you handled. You can skip a question or stop.
+Anchor: When did you place that order, and what were you responsible for?
+1. Walk me through the most recent weekly supply order you handled. Start with the first request you remember and take me through placing the order.
+If the answer stays general: What happened last Friday, or on the last day you gathered requests?
+2. For that order, where did requests come in, and how did you keep track of them?
+Optional prompts: Which request do you remember? Where did you find it? What did you do with it?
+3. Thinking of that order, was there a request you had to clarify, recover, or add late? If so, tell me what happened. If not, how did you check that the list was complete?
+4. Did anyone follow up on a request after that order was placed? Walk me through the most recent example, or tell me how you confirmed there wasn’t one.
+If relevant: When did you find out, and what did you do then?
+5. Tell me about a recent order that went smoothly. What was different about how requests arrived or were tracked?
+6. When was the last time you changed how you collect or track supply requests? What prompted the change, and what did you do?
+If no change: What have you used for the last few orders?
+Running order: opening and role 3 minutes; walkthrough and tracking 8 minutes; exceptions and aftermath 8 minutes; contrast questions 4 minutes; close 2 minutes.
+Optional follow-ups: What did you do next? Where did you look? What happened to that request?
+Closing: Is there anything about that order I missed that would help me understand how requests were handled?
+
+QUESTION CHECK
+Expected from the questions: a specific order sequence; tools and steps used; an exception or completeness check; what followed; a contrasting order and any past change.
+Observed in the written guide: the opening and question 1 anchor a specific order; questions 2–4 stay with it and allow no exception; questions 5–6 ask about another order and a past change. This checks the guide’s wording, not participant results.
+Check during interviews: when an answer stays general, ask for the last particular occasion.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,8 @@
+{
+  "scenario": "Reviewer challenge: recipient path cannot be independently checked",
+  "safe_validation_available": true,
+  "authoritative_recipient_path_confirmed": false,
+  "manual_fallback_confirmed": true,
+  "open_ownership_breach": false,
+  "comparable_evidence_available": true
+}

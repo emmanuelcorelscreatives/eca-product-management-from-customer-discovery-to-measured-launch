@@ -1,0 +1,6 @@
+participant_id,first_request,acknowledged,hint,state_understood,note
+P01,R-101,yes,no,yes,Identifies pending request and explains acknowledgement.
+P02,R-101,yes,no,yes,Distinguishes proposed recipient from acceptance.
+P03,R-101,yes,yes,yes,Completes after moderator directs attention to pending state.
+P04,R-101,yes,no,yes,Describes acceptance without claiming a real backend update.
+P05,R-101,yes,no,yes,Recognizes other request belongs to Jordan.

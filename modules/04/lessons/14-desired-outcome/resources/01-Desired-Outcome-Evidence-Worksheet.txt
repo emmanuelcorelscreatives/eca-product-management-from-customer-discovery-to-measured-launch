@@ -1,0 +1,114 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 14: Desired outcome
+Resource: Desired Outcome Evidence Worksheet
+Purpose: Turn one supported discovery insight into a bounded, solution-free statement of the customer’s desired change, with traceable evidence.
+
+DESIRED OUTCOME EVIDENCE WORKSHEET
+
+1. INPUT FROM YOUR COMPLETED SYNTHESIS
+
+Supported insight:
+____________________________________________________________
+
+Customer segment:
+____________________________________________________________
+
+Relevant situation or trigger:
+____________________________________________________________
+
+Source-linked observations:
+
+A. Source and location: ______________________________________
+Observation: __________________________________________________
+What it supports: _____________________________________________
+
+B. Source and location: ______________________________________
+Observation: __________________________________________________
+What it supports: _____________________________________________
+
+C. Source and location: ______________________________________
+Observation: __________________________________________________
+What it supports: _____________________________________________
+
+2. CURRENT EVIDENCE-BACKED STATE
+
+Describe what the customer currently does, experiences, or cannot reliably accomplish. Use behavioral language and stay within the researched situation.
+
+Current state:
+____________________________________________________________
+____________________________________________________________
+
+3. IDENTIFY THE DESIRED CHANGE
+
+Ask: If this supported difficulty were addressed, what could the customer do differently?
+
+Desired change:
+____________________________________________________________
+____________________________________________________________
+
+Optional evidence-backed friction to remove:
+____________________________________________________________
+
+4. DRAFT THE OUTCOME
+
+Working template:
+For [customer], when [situation], they can [desired change], without [evidence-backed friction].
+
+Use the final clause only when the evidence supports it.
+
+Draft outcome:
+____________________________________________________________
+____________________________________________________________
+
+5. MAP THE WORDING TO THE EVIDENCE
+
+Outcome phrase: ______________________________________________
+Supported by: __________________________________________________
+
+Outcome phrase: ______________________________________________
+Supported by: __________________________________________________
+
+Outcome phrase: ______________________________________________
+Supported by: __________________________________________________
+
+Outcome phrase: ______________________________________________
+Supported by: __________________________________________________
+
+6. QUALITY CHECK
+
+[ ] Customer-owned: The statement describes progress for the customer, not a company result.
+[ ] Solution-free: The statement does not require a particular feature, product, channel, or technology.
+[ ] Evidence-backed: Every meaningful phrase can be traced to a discovery source.
+[ ] Bounded: The researched customer and relevant situation are clear.
+[ ] Precise: The statement avoids vague words such as "better" or "easier" unless the specific meaning is stated.
+[ ] No overclaim: The statement does not add unsupported speed, scale, emotional, or financial claims.
+
+7. EVIDENCE REFERENCES
+
+Evidence: _____________________________________________________
+____________________________________________________________
+
+COMPLETED EXAMPLE
+
+Customer: Coordinators at small home-service firms
+
+Situation: A customer asks to reschedule after crews have been assigned
+
+Current state: After crews have been assigned, coordinators cannot reliably confirm a feasible replacement appointment during the original customer conversation and may need to call back with a correction.
+
+Desired outcome: For coordinators at small home-service firms, when a customer asks to reschedule after crews are assigned, they can confirm a feasible replacement appointment during the same conversation without later correction.
+
+Evidence: Interview 03, 12:40; Interview 05, 09:15; Interview 07, 14:22.
+
+FEATURE-LED DRAFT TO AVOID
+
+Use a shared calendar that automatically finds the best slot.
+
+Why it fails: It selects a solution instead of stating the customer’s desired change.
+
+COMPANY-GOAL DRAFT TO AVOID
+
+Reduce rescheduling costs by 20% and improve retention.
+
+Why it fails: It states a company result and introduces an unsupported target rather than describing customer progress.
+
+Verified course plan date: 2026-11-04

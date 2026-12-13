@@ -1,0 +1,27 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 10: Pattern finding
+Resource: Pickup-time pattern-finding practice worksheet
+Purpose: Provides fictional source-referenced excerpts and a reusable group summary for following the spreadsheet demonstration.
+
+FICTIONAL PRACTICE EXCERPTS
+The references below identify participant notes and example line numbers. They are practice material, not real interview results. Paste the tab-separated rows into a blank spreadsheet starting at A1.
+
+Source	Interview excerpt	Group
+P01 L12	I checked the chat and the sheet to find the latest pickup time.	
+P01 L15	I asked the evening lead which time was final.	
+P02 L09	I searched yesterday's messages for the final pickup time.	
+P03 L18	I opened the shared sheet, then checked the group chat for a newer time.	
+P04 L11	I called dispatch to confirm which pickup time to use.	
+P05 L07	I sent the old pickup time to the driver; they missed the collection window.	
+
+GROUP SUMMARY TEMPLATE
+Group | People | Observations | Sources | Consequence described
+[Action or difficulty named from the excerpts] | [Count distinct participants] | [Count rows] | [List every note-and-line reference] | [State only what the accounts describe]
+
+COMPLETED EXAMPLE
+Reconciling pickup times | 4 | 5 | P01 L12; P01 L15; P02 L09; P03 L18; P04 L11 | Extra checking or confirmation; no duration stated
+Old time sent; collection window missed | 1 | 1 | P05 L07 | Missed collection window reported
+
+FOR YOUR OWN NOTES
+Keep one observation per row. Preserve a reference that takes you back to its interview note. Group by a shared action or difficulty rather than a broad topic. Count people and observations separately. Describe consequences from the referenced accounts without converting frequency into an importance score.
+
+Verified course plan date: 2026-11-04

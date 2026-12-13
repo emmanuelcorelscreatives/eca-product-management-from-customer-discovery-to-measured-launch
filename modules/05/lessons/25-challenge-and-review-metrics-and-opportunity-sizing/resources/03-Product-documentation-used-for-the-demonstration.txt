@@ -1,0 +1,11 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 25: Challenge and review: Metrics and opportunity sizing
+Resource: Product documentation used for the demonstration
+Purpose: Records the product-specific actions and data-quality principle behind the practical exercise, outside the spoken lesson.
+
+Google’s Sheets help describes creating a spreadsheet from the Sheets home screen. ([support.google.com](https://support.google.com/docs/answer/6000292?co=GENIE.Platform%3DDesktop&hl=en_to&utm_source=openai))
+Google’s Sheets help describes entering formulas with an equals sign. ([support.google.com](https://support.google.com/docs/answer/46977?hl=en&utm_source=openai))
+Google’s Sheets help documents editing cells and formatting numbers. ([support.google.com](https://support.google.com/docs/answer/46973?hl=en---As&utm_source=openai))
+Google’s Sheets help documents making a copy when a separate review copy is needed. ([support.google.com](https://support.google.com/docs/answer/49114?hl=en&utm_source=openai))
+Amplitude’s documentation describes missing or unexpected analytics data and the need to investigate events that do not appear as expected. ([amplitude.com](https://www.amplitude.com/docs/data/troubleshooting/missing-data?utm_source=openai))
+
+Verified course plan date: 2026-11-04

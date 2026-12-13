@@ -1,0 +1,7 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 24: Guided build: Metrics and opportunity sizing
+Resource: Official reference notes
+Purpose: Provide source grounding for the demonstrated spreadsheet actions and the distinction between an outcome measure, its inputs, and an uncertainty range.
+
+Google Sheets Help documents creating a spreadsheet, entering formulas beginning with =, renaming sheets, and using Fill right. Amplitude’s North Star Framework describes an outcome measure supported by input measures. HM Treasury’s Green Book discusses explicit assumptions and sensitivity analysis for uncertain estimates. ([support.google.com](https://support.google.com/docs/answer/6000292?hl=en-GI&utm_source=openai))
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,6 @@
+request_id,handoff_id,offered_at,deadline,acknowledged_at,intended_recipient,ack_recipient,confirmed_owner,confirmed_owner_count,record_complete,manual_fallback
+R201,H201,2026-10-05T08:00:00Z,2026-10-05T09:00:00Z,2026-10-05T08:30:00Z,OP1,OP1,OP1,1,true,false
+R202,H202,2026-10-05T08:05:00Z,2026-10-05T09:00:00Z,2026-10-05T09:00:00Z,OP2,OP2,OP2,1,true,false
+R203,H203,2026-10-05T08:10:00Z,2026-10-05T09:00:00Z,2026-10-05T09:10:00Z,OP3,OP3,OP3,1,true,false
+R204,H204,2026-10-05T08:15:00Z,2026-10-05T09:00:00Z,,OP4,,,0,true,true
+R205,H205,2026-10-05T08:20:00Z,2026-10-05T09:00:00Z,,OP5,,,0,true,false

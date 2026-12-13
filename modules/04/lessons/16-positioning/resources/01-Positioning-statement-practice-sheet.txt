@@ -1,0 +1,20 @@
+Product Management: From Customer Discovery to Measured Launch — Lesson 16: Positioning
+Resource: Positioning statement practice sheet
+Purpose: A copyable drafting and review sheet for the four parts of a positioning statement. ([aprildunford.com](https://www.aprildunford.com/post/an-introduction-to-positioning?utm_source=openai))
+
+Bring forward your defined customer segment, problem, desired outcome, and alternatives.
+
+Audience and situation: ____________________
+Present difficulty: ____________________
+Desired improvement: ____________________
+Specific current alternative: ____________________
+Proposed approach: ____________________
+Difference from that alternative: ____________________
+Why the difference might justify a change in behavior: ____________________
+Claim that still needs to be checked: ____________________
+
+Draft: For [specific audience in this situation] who [present difficulty], [proposed approach] is designed to [desired improvement]. Unlike [specific current alternative], it would [difference that could matter to this audience].
+
+Review: Can you identify the audience, problem, benefit, and credible difference? Does the difference address the named alternative? Have you described an intended result as a guarantee? Would the proposed benefit still follow if customers kept using their present workaround?
+
+Verified course plan date: 2026-11-04

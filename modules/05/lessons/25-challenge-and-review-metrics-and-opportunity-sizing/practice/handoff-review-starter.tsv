@@ -1,0 +1,17 @@
+Review item	Original	Revised / check	Basis
+30-day active accounts	1000	1000	Original active-account count; includes accounts not eligible for handoff
+30-day eligible accounts	1000		Eligibility audit of same 30-day window; 600 eligible
+Lower additional try share	0.10	0.10	Assumption: additional share of eligible accounts that try
+Upper additional try share	0.20	0.20	Assumption: additional share of eligible accounts that try
+Lower completion share	0.40	0.40	Assumption: completion among additional trying accounts
+Upper completion share	0.60	0.60	Assumption: completion among additional trying accounts
+Low additional completing accounts	=B3*B4*B6		30-day scenario; distinct accounts; not a forecast
+High additional completing accounts	=B3*B5*B7		30-day scenario; distinct accounts; not a forecast
+QA eligible accounts		20	One-week check sample; not the full 30-day population
+Server-confirmed completing accounts		12	One confirmed completion for each of 12 sample accounts
+Accounts with matching completion event		8	Matched to confirmed accounts in the same check
+Confirmed accounts without matching event			Check: confirmed minus matched
+Match share in confirmed sample			Check: matched divided by confirmed; sample only
+Measurement claim	Handoff-completed event measures successful handoffs		Revise after comparing confirmed completions and matching events
+Estimate statement	40–120 additional completing accounts per 30 days		Revise after changing the eligible-account input
+Open check			Keep the unresolved measurement limitation visible

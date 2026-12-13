@@ -1,0 +1,8 @@
+{
+  "scenario": "Synthetic bounded validation review",
+  "safe_validation_available": true,
+  "authoritative_recipient_path_confirmed": true,
+  "manual_fallback_confirmed": true,
+  "open_ownership_breach": false,
+  "comparable_evidence_available": true
+}

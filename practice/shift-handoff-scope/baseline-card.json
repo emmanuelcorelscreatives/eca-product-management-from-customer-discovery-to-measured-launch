@@ -1,0 +1,7 @@
+{
+  "scenario": "Synthetic baseline dependency card",
+  "intended_recipient_identifiable": true,
+  "recipient_authorization_verified": true,
+  "manual_fallback_confirmed": true,
+  "proposed_outcome": "Intended recipient explicitly acknowledges; pending and confirmed states remain distinct"
+}
